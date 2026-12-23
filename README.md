@@ -11,7 +11,8 @@ Nous l'avons développé à quatre avec Node.js, Express et SQLite.
   <img src="https://raw.githubusercontent.com/juliendupuis0/TheFileManager/main/docs/screenshots/accueil.png" width="600" alt="Page d'accueil de TheFileManager : éléments épinglés, récents et favoris">
 </a>
 
-<br></br>
+<br>
+<br>
 Ma part : rassembler le code de l'équipe, passer l'affichage
 côté serveur et rédiger la documentation.
 
