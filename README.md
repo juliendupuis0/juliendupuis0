@@ -16,4 +16,4 @@ côté serveur et rédiger la documentation.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/dupuis-julien) · contact.juliendupuis@gmail.com
+contact.juliendupuis@gmail.com
